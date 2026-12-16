@@ -15,6 +15,7 @@ def main() -> None:
     if (
         not 1 <= len(ENTRY) <= LIMIT
         or "\n" in ENTRY
+        or "\r" in ENTRY
         or ENTRY != ENTRY.strip()
     ):
         raise ValueError("entry must be one trimmed line within the limit")
